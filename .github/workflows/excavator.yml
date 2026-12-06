@@ -20,3 +20,14 @@ jobs:
         uses: ScoopInstaller/GithubActions@5bceeda181721d9d10a18fdcc3ddca6f33467ae6 # v3.0.0
         env:
           SKIP_UPDATED: 1
+      - name: Sync README app table
+        shell: pwsh
+        run: |
+          ./scripts/update-readme.ps1
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if (git status --porcelain README.md) {
+            git add README.md
+            git commit -m "docs: sync app table in README"
+            git push
+          }
