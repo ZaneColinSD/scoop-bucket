@@ -1,0 +1,26 @@
+{
+    "version": "1.5.6",
+    "description": "使用 Python + Qt6 + QFluentWidgets 构建的现代化 QQ 表情包提取工具",
+    "homepage": "https://github.com/VanillaNahida/QQFavoriteExtract",
+    "license": "GPL-3.0-only",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/VanillaNahida/QQFavoriteExtract/releases/download/v1.5.6/QQFavoriteExtract_1.5.6_pyinstaller_portable.zip",
+            "hash": "a1809fb30ec18dc94400d40330818ec2dbba12db5b00a855e60e51183ca823c1"
+        }
+    },
+    "shortcuts": [
+        [
+            "QQFavoriteExtract.exe",
+            "QQFavoriteExtract"
+        ]
+    ],
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/VanillaNahida/QQFavoriteExtract/releases/download/v$version/QQFavoriteExtract_$version_pyinstaller_portable.zip"
+            }
+        }
+    }
+}

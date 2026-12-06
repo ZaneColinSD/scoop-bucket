@@ -1,0 +1,26 @@
+{
+    "version": "2.3.3",
+    "description": "明日方舟帧操小助手 (ArknightsFrameAssistant / AFA)，提供全按键自定义与高精度操作",
+    "homepage": "https://github.com/CloudTracey/arknights-frame-assistant",
+    "license": "GPL-3.0-only",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/CloudTracey/arknights-frame-assistant/releases/download/v2.3.3/AFA.exe",
+            "hash": "96e7e166e129e18c7f1646b324644058ebd130b41b4cbff3c0468aa36f4670f1"
+        }
+    },
+    "shortcuts": [
+        [
+            "AFA.exe",
+            "Arknights Frame Assistant"
+        ]
+    ],
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/CloudTracey/arknights-frame-assistant/releases/download/v$version/AFA.exe"
+            }
+        }
+    }
+}

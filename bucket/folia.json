@@ -1,0 +1,30 @@
+{
+    "version": "0.8.2",
+    "description": "专注于绚丽歌词动画效果的多平台本地/在线音乐播放器",
+    "homepage": "https://github.com/chthollyphile/folia-major",
+    "license": "AGPL-3.0-only",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/chthollyphile/folia-major/releases/download/v0.8.2/Folia-Setup-0.8.2.exe#/dl.7z",
+            "hash": "867a73efcc913de90c5c7712684cfd2d05da9d6a8c265b855935d928f928f0dc"
+        }
+    },
+    "pre_install": [
+        "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\"",
+        "Remove-Item \"$dir\\`$*\", \"$dir\\Uninstall*\" -Force -Recurse -ErrorAction SilentlyContinue"
+    ],
+    "shortcuts": [
+        [
+            "Folia.exe",
+            "Folia"
+        ]
+    ],
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/chthollyphile/folia-major/releases/download/v$version/Folia-Setup-$version.exe#/dl.7z"
+            }
+        }
+    }
+}

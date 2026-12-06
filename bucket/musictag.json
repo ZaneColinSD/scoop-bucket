@@ -1,0 +1,30 @@
+{
+    "version": "0.2.3",
+    "description": "逐首为本地 FLAC/MP3 补全元数据（歌名/专辑/封面/歌词）的跨平台桌面工具",
+    "homepage": "https://github.com/zsxink/MusicTag",
+    "license": {
+        "identifier": "Freeware",
+        "url": "https://github.com/zsxink/MusicTag/blob/main/LICENSE"
+    },
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/zsxink/MusicTag/releases/download/v0.2.3/MusicTag_0.2.3_x64-setup.exe#/dl.7z",
+            "hash": "9c922033642d0ec8d67623cc691349d4902863a1c3be7265340d61d468863bdf"
+        }
+    },
+    "post_install": "Remove-Item \"$dir\\`$*\", \"$dir\\uninstall*\" -Force -Recurse -ErrorAction SilentlyContinue",
+    "shortcuts": [
+        [
+            "music-tag.exe",
+            "MusicTag"
+        ]
+    ],
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/zsxink/MusicTag/releases/download/v$version/MusicTag_$version_x64-setup.exe#/dl.7z"
+            }
+        }
+    }
+}

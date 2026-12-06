@@ -1,0 +1,27 @@
+{
+    "version": "3.14.0",
+    "description": "Arknights Desktop Pets | 明日方舟桌宠 (ArkPets)",
+    "homepage": "https://github.com/isHarryh/Ark-Pets",
+    "license": "GPL-3.0-only",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/isHarryh/Ark-Pets/releases/download/v3.14.0/ArkPets-v3.14.0.zip",
+            "hash": "4d7ad91b3199b8962991e9e717f2d9fa471a621affb4822723a6f9bfce6f81ed",
+            "extract_dir": "ArkPets"
+        }
+    },
+    "shortcuts": [
+        [
+            "ArkPets.exe",
+            "ArkPets"
+        ]
+    ],
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/isHarryh/Ark-Pets/releases/download/v$version/ArkPets-v$version.zip"
+            }
+        }
+    }
+}
