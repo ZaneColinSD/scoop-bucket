@@ -1,0 +1,29 @@
+{
+    "version": "V.B20",
+    "description": "Apex Neural Rendering (ANR) 帧生成模组完整包（含 OptiScaler）",
+    "homepage": "https://apexcompute.com/neural-rendering",
+    "license": {
+        "identifier": "Unknown",
+        "url": "https://github.com/apex-compute/ANR"
+    },
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/apex-compute/ANR/releases/download/FG-V.B20/anr-fg-V.B20-full.zip",
+            "hash": "999e8b08ac177749880d75018bbe02f6d184730bbd3bb13b68633860bf491598"
+        }
+    },
+    "checkver": {
+        "github": "https://github.com/apex-compute/ANR",
+        "regex": "tag/FG-(V\\.[\\w.-]+)"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/apex-compute/ANR/releases/download/FG-$version/anr-fg-$version-full.zip"
+            }
+        },
+        "hash": {
+            "url": "$baseurl/SHA256SUMS.txt"
+        }
+    }
+}

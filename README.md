@@ -23,6 +23,7 @@ scoop install personal/<软件名>
 | 软件 | 当前版本 | 简介 | 安装命令 |
 | :--- | :--- | :--- | :--- |
 <!-- APPS_TABLE_START -->
+| [anr](https://apexcompute.com/neural-rendering) | `V.B20` | Apex Neural Rendering (ANR) 帧生成模组完整包（含 OptiScaler） | `scoop install personal/anr` |
 | [arke](https://github.com/Koimsurai/Arke) | `0.11.2` | A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI. | `scoop install personal/arke` |
 | [astrbot-desktop](https://github.com/AstrBotDevs/AstrBot-desktop) | `4.30.3` | The desktop edition of AstrBot, designed for fast local installation and convenient access to ChatUI and plugins. | `scoop install personal/astrbot-desktop` |
 | [light-c](https://www.lightc.app/) | `2.19.3` | 免费、极简、轻量且高性能的 C 盘清理工具 | `scoop install personal/light-c` |
