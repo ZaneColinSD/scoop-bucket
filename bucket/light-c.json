@@ -1,0 +1,35 @@
+{
+    "version": "2.19.3",
+    "description": "免费、极简、轻量且高性能的 C 盘清理工具",
+    "homepage": "https://www.lightc.app/",
+    "license": {
+        "identifier": "Unknown",
+        "url": "https://github.com/Chunyu33/light-c/blob/main/LICENSE"
+    },
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/Chunyu33/light-c/releases/download/v2.19.3/LightC_portable_x64_v2.19.3.zip",
+            "hash": "8ba6c7b5f97e1d374f1ffef2f5339d92483fed8d037153ba2e6386726020c4b3"
+        }
+    },
+    "shortcuts": [
+        [
+            "LightC.exe",
+            "LightC"
+        ]
+    ],
+    "persist": "webview",
+    "checkver": {
+        "github": "https://github.com/Chunyu33/light-c"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/Chunyu33/light-c/releases/download/v$version/LightC_portable_x64_v$version.zip"
+            }
+        },
+        "hash": {
+            "url": "$baseurl/SHA256SUMS.txt"
+        }
+    }
+}
