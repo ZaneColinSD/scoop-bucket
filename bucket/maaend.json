@@ -1,0 +1,36 @@
+{
+    "version": "3.4.0",
+    "description": "MaaEnd 终末地小助手：基于视觉 AI 的「明日方舟：终末地」自动化工具",
+    "homepage": "https://maaend.com",
+    "license": "AGPL-3.0-only",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/MaaEnd/MaaEnd/releases/download/v3.4.0/MaaEnd-win-x86_64-v3.4.0.zip",
+            "hash": "05c90c36a183e9fd80f6c01942ed00507b5666ccc7cee7d17a9ae82a495fb3c2"
+        },
+        "arm64": {
+            "url": "https://github.com/MaaEnd/MaaEnd/releases/download/v3.4.0/MaaEnd-win-aarch64-v3.4.0.zip",
+            "hash": "67590320e3196b7d80c3c240d7df6fb30dbe4a54ec7767ca05a2c6762b64a0d1"
+        }
+    },
+    "shortcuts": [
+        [
+            "MaaEnd.exe",
+            "MaaEnd"
+        ]
+    ],
+    "persist": "config",
+    "checkver": {
+        "github": "https://github.com/MaaEnd/MaaEnd"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/MaaEnd/MaaEnd/releases/download/v$version/MaaEnd-win-x86_64-v$version.zip"
+            },
+            "arm64": {
+                "url": "https://github.com/MaaEnd/MaaEnd/releases/download/v$version/MaaEnd-win-aarch64-v$version.zip"
+            }
+        }
+    }
+}

@@ -25,7 +25,9 @@ scoop install personal/<软件名>
 | :--- | :--- | :--- | :--- |
 | [arke](https://github.com/Koimsurai/Arke) | `0.11.2` | A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI. | `scoop install personal/arke` |
 | [astrbot-desktop](https://github.com/AstrBotDevs/AstrBot-desktop) | `4.30.3` | The desktop edition of AstrBot, designed for fast local installation and convenient access to ChatUI and plugins. | `scoop install personal/astrbot-desktop` |
-| [nectarlink](https://github.com/thtbee/nectarlink) | `0.1.6` | Your Android phone and your PC, working as one. Local-first, end-to-end encrypted, no account. | `scoop install personal/nectarlink` |
+| [maa](https://maa.plus) | `6.23.3` | 《明日方舟》小助手，全日常一键长草！\| A one-click tool for the daily tasks of Arknights, supporting all clients. | `scoop install personal/maa` |
+| [maaend](https://maaend.com) | `3.4.0` | MaaEnd 终末地小助手：基于视觉 AI 的「明日方舟：终末地」自动化工具 | `scoop install personal/maaend` |
+| [ok-ww](https://ok-script.com/ok-ww) | `3.8.20` | 鸣潮 后台自动战斗 自动刷声骸 一键日常 \| Automation for Wuthering Waves | `scoop install personal/ok-ww` |
 | [pane](https://github.com/LBEILC/Pane) | `1.4.1` | Windows 11 上的磨砂玻璃效率工具：启动器、剪贴板、鼠标手势、超级面板、AI | `scoop install personal/pane` |
 | [pulse](https://github.com/jimmgreen/pulse) | `1.0.62` | 为 Windows 打造的现代文件管理器，让浏览、搜索和整理文件更顺手。 | `scoop install personal/pulse` |
 <!-- APPS_TABLE_END -->
