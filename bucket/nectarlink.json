@@ -1,0 +1,40 @@
+{
+    "version": "0.1.6",
+    "description": "Your Android phone and your PC, working as one. Local-first, end-to-end encrypted, no account.",
+    "homepage": "https://github.com/thtbee/nectarlink",
+    "license": {
+        "identifier": "Unknown",
+        "url": "https://github.com/thtbee/nectarlink/blob/main/LICENSE"
+    },
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/thtbee/nectarlink/releases/download/v0.1.6/Nectarlink-0.1.6-x64-setup.exe#/dl.7z",
+            "hash": "9251b13534eaae1cbc1b8e8bf900e786be587f334f52fb42518932bc1366a81b"
+        },
+        "arm64": {
+            "url": "https://github.com/thtbee/nectarlink/releases/download/v0.1.6/Nectarlink-0.1.6-arm64-setup.exe#/dl.7z",
+            "hash": "200ea01e5707f167d621ee0e35111c622c1f538918223bd9ce1cbe3bae8a39ce"
+        }
+    },
+    "pre_install": "Remove-Item \"$dir\\`$PLUGINSDIR\", \"$dir\\uninstall.exe\" -Force -Recurse -ErrorAction SilentlyContinue",
+    "shortcuts": [
+        [
+            "nectarlink-desktop.exe",
+            "NectarLink"
+        ]
+    ],
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/thtbee/nectarlink/releases/download/v$version/Nectarlink-$version-x64-setup.exe#/dl.7z"
+            },
+            "arm64": {
+                "url": "https://github.com/thtbee/nectarlink/releases/download/v$version/Nectarlink-$version-arm64-setup.exe#/dl.7z"
+            }
+        },
+        "hash": {
+            "url": "$baseurl/SHA256SUMS.txt"
+        }
+    }
+}

@@ -1,0 +1,37 @@
+{
+    "version": "4.30.3",
+    "description": "The desktop edition of AstrBot, designed for fast local installation and convenient access to ChatUI and plugins.",
+    "homepage": "https://github.com/AstrBotDevs/AstrBot-desktop",
+    "license": "AGPL-3.0-only",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/AstrBotDevs/AstrBot-desktop/releases/download/v4.30.3/AstrBot_4.30.3_windows_amd64_portable.zip",
+            "hash": "0375ef1b5740c40c7e26c04e7011c0501559ed501726104d48c25389467454de",
+            "extract_dir": "AstrBot_4.30.3_windows_amd64_portable"
+        },
+        "arm64": {
+            "url": "https://github.com/AstrBotDevs/AstrBot-desktop/releases/download/v4.30.3/AstrBot_4.30.3_windows_arm64_portable.zip",
+            "hash": "1f7d910b7f9d1037ea72c242d18567cd7f17b06ca175ee69499d24d3ec80f34b",
+            "extract_dir": "AstrBot_4.30.3_windows_arm64_portable"
+        }
+    },
+    "shortcuts": [
+        [
+            "astrbot-desktop-tauri.exe",
+            "AstrBot"
+        ]
+    ],
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/AstrBotDevs/AstrBot-desktop/releases/download/v$version/AstrBot_$version_windows_amd64_portable.zip",
+                "extract_dir": "AstrBot_$version_windows_amd64_portable"
+            },
+            "arm64": {
+                "url": "https://github.com/AstrBotDevs/AstrBot-desktop/releases/download/v$version/AstrBot_$version_windows_arm64_portable.zip",
+                "extract_dir": "AstrBot_$version_windows_arm64_portable"
+            }
+        }
+    }
+}
