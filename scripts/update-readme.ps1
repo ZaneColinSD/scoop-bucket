@@ -8,8 +8,6 @@ $utf8NoBom = [System.Text.UTF8Encoding]::new($false)
 $manifests = Get-ChildItem -Path $bucketDir -Filter '*.json' | Sort-Object Name
 
 $lines = [System.Collections.Generic.List[string]]::new()
-$lines.Add('| 软件 | 当前版本 | 简介 | 安装命令 |')
-$lines.Add('| :--- | :--- | :--- | :--- |')
 
 foreach ($file in $manifests) {
     $name = [System.IO.Path]::GetFileNameWithoutExtension($file.Name)
@@ -21,7 +19,7 @@ foreach ($file in $manifests) {
     $lines.Add("| $title | ``$version`` | $desc | ``scoop install personal/$name`` |")
 }
 
-$table = $lines -join "`n"
+$table = $lines -join "`r`n"
 $readme = [System.IO.File]::ReadAllText($readmePath, $utf8NoBom)
 $pattern = '(?s)(<!-- APPS_TABLE_START -->\r?\n).*?(\r?\n<!-- APPS_TABLE_END -->)'
 

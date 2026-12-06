@@ -20,9 +20,9 @@ scoop install personal/<软件名>
 
 ## 已收录软件
 
-<!-- APPS_TABLE_START -->
 | 软件 | 当前版本 | 简介 | 安装命令 |
 | :--- | :--- | :--- | :--- |
+<!-- APPS_TABLE_START -->
 | [arke](https://github.com/Koimsurai/Arke) | `0.11.2` | A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI. | `scoop install personal/arke` |
 | [astrbot-desktop](https://github.com/AstrBotDevs/AstrBot-desktop) | `4.30.3` | The desktop edition of AstrBot, designed for fast local installation and convenient access to ChatUI and plugins. | `scoop install personal/astrbot-desktop` |
 | [maa](https://maa.plus) | `6.23.3` | 《明日方舟》小助手，全日常一键长草！\| A one-click tool for the daily tasks of Arknights, supporting all clients. | `scoop install personal/maa` |
