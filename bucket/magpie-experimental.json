@@ -1,0 +1,41 @@
+{
+    "version": "0.7.1-experimental",
+    "description": "大力喜鹊 (Magpie Experimental by SAOG0721) — 支持 DLSS/FSR/XeSS、帧生成、DLSSNR 与 RTX Video 的窗口缩放实验版",
+    "homepage": "https://github.com/SAOG0721/Magpie",
+    "license": "GPL-3.0-only",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/SAOG0721/Magpie/releases/download/v0.7.1-experimental/Magpie-Experimental-x64.zip",
+            "hash": "a043ab5af2629f0f87e7dcf69492789b2af63a4f4881b70f1ea5ad634e6a306c"
+        }
+    },
+    "extract_dir": "Magpie-Experimental-x64",
+    "pre_install": "Copy-Item \"$persist_dir\\ScaleModels.json\" \"$dir\\ScaleModels.json\" -ErrorAction 'SilentlyContinue'",
+    "shortcuts": [
+        [
+            "Magpie.exe",
+            "大力喜鹊 (Magpie Experimental)"
+        ]
+    ],
+    "persist": [
+        "config",
+        "cache",
+        "logs"
+    ],
+    "pre_uninstall": "Copy-Item \"$dir\\ScaleModels.json\" \"$persist_dir\\ScaleModels.json\" -ErrorAction 'SilentlyContinue'",
+    "checkver": {
+        "url": "https://github.com/SAOG0721/Magpie/releases.atom",
+        "regex": "releases/tag/v([\\w.-]+)"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/SAOG0721/Magpie/releases/download/v$version/Magpie-Experimental-x64.zip"
+            }
+        },
+        "hash": {
+            "url": "https://github.com/SAOG0721/Magpie/releases/expanded_assets/v$version",
+            "regex": "(?s)Magpie-Experimental-x64\\.zip.*?sha256:($sha256)"
+        }
+    }
+}

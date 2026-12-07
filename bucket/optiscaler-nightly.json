@@ -1,0 +1,36 @@
+{
+    "version": "10.0.0-pre1.20261206.bb537f52",
+    "description": "OptiScaler Nightly 帧生成与超分模组每日构建包",
+    "homepage": "https://github.com/optiscaler/OptiScaler-nightly",
+    "license": {
+        "identifier": "MIT",
+        "url": "https://github.com/optiscaler/OptiScaler/blob/master/LICENSE"
+    },
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/optiscaler/OptiScaler-nightly/releases/download/nightly-20261206/OptiScaler_v10.0.0-pre1_20261206_bb537f52.7z",
+            "hash": "50712153509e7376abc74f6c8a04d8cbf29f05108e58bb6eabf94cc62882ff58"
+        }
+    },
+    "checkver": {
+        "script": [
+            "$tag = ([regex]::Match((Invoke-WebRequest 'https://github.com/optiscaler/OptiScaler-nightly/releases.atom' -UseBasicParsing).Content, 'releases/tag/(nightly-\\d+)')).Groups[1].Value",
+            "$assets = (Invoke-WebRequest \"https://github.com/optiscaler/OptiScaler-nightly/releases/expanded_assets/$tag\" -UseBasicParsing).Content",
+            "$file = ([regex]::Match($assets, 'OptiScaler_v[\\w.-]+_\\d+_[0-9a-f]+\\.7z')).Value",
+            "\"$tag $file\""
+        ],
+        "regex": "(?<tag>nightly-(?<date>\\d+)) (?<file>OptiScaler_v(?<ver>[\\w.-]+)_\\d+_(?<commit>[0-9a-f]+)\\.7z)",
+        "replace": "${ver}.${date}.${commit}"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/optiscaler/OptiScaler-nightly/releases/download/$matchTag/$matchFile"
+            }
+        },
+        "hash": {
+            "url": "https://github.com/optiscaler/OptiScaler-nightly/releases/expanded_assets/$matchTag",
+            "regex": "(?s)$basename.*?sha256:($sha256)"
+        }
+    }
+}

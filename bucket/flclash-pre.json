@@ -1,0 +1,58 @@
+{
+    "version": "0.9.5",
+    "description": "FlClash 尝鲜版（追踪最新 Release 与 Pre-release）— 基于 ClashMeta 的多平台代理客户端",
+    "homepage": "https://github.com/concord-net/FlClash",
+    "license": "GPL-3.0-only",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.5/FlClash-0.9.5-windows-amd64-portable.zip",
+            "hash": "22a8ea30a54240dd16722f2e3b02015e5758a0c5e200eb53632c468db88ab93c"
+        },
+        "arm64": {
+            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.5/FlClash-0.9.5-windows-arm64-portable.zip",
+            "hash": "f53106d5c11578bcff163dd31dc80cc35444fe4d3d3cfe0b930436240e63ea5a"
+        }
+    },
+    "shortcuts": [
+        [
+            "FlClash.exe",
+            "FlClash (Pre-release)"
+        ]
+    ],
+    "uninstaller": {
+        "script": [
+            "if (-not (Get-Service -Name \"FlClashHelperService\" -ErrorAction SilentlyContinue)) { return }",
+            "Write-Host \"`nInstallation of `'FlClashHelperService`' detected, it may suspend scoop uninstallation or cleanup process.\" -ForegroundColor DarkYellow",
+            "Write-Host \"In this case, open the updated app before cleanup or run following command with administrator privilege:\" -ForegroundColor DarkYellow",
+            "Write-Host \"sc.exe stop FlClashHelperService | Out-Null; sc.exe delete FlClashHelperService | Out-Null\" -ForegroundColor DarkYellow"
+        ]
+    },
+    "checkver": {
+        "script": [
+            "$tag = ([regex]::Match((Invoke-WebRequest 'https://github.com/concord-net/FlClash/releases.atom' -UseBasicParsing).Content, 'releases/tag/(v[^\"<>]+)')).Groups[1].Value",
+            "$assets = (Invoke-WebRequest \"https://github.com/concord-net/FlClash/releases/expanded_assets/$tag\" -UseBasicParsing).Content",
+            "$pkgver = ([regex]::Match($assets, 'FlClash-([^\"/]+)-windows-amd64-portable\\.zip')).Groups[1].Value",
+            "\"$tag $pkgver\""
+        ],
+        "regex": "(?<tag>v\\S+) (?<pkgver>\\S+)",
+        "replace": "${pkgver}"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/concord-net/FlClash/releases/download/$matchTag/FlClash-$version-windows-amd64-portable.zip",
+                "hash": {
+                    "url": "https://github.com/concord-net/FlClash/releases/expanded_assets/$matchTag",
+                    "regex": "(?s)FlClash-$version-windows-amd64-portable\\.zip.*?sha256:($sha256)"
+                }
+            },
+            "arm64": {
+                "url": "https://github.com/concord-net/FlClash/releases/download/$matchTag/FlClash-$version-windows-arm64-portable.zip",
+                "hash": {
+                    "url": "https://github.com/concord-net/FlClash/releases/expanded_assets/$matchTag",
+                    "regex": "(?s)FlClash-$version-windows-arm64-portable\\.zip.*?sha256:($sha256)"
+                }
+            }
+        }
+    }
+}

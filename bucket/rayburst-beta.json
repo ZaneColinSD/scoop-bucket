@@ -1,0 +1,45 @@
+{
+    "version": "4.1.4-beta.1",
+    "description": "Rayburst Beta（追踪最新 Beta 与正式版）— 现代化开源下载管理器",
+    "homepage": "https://rayburst.pages.dev",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/AnInsomniacy/rayburst/releases/download/v4.1.4-beta.1/Rayburst_4.1.4-beta.1_x64-setup.exe#/dl.7z",
+            "hash": "0794d00592515a341fa985be75c50d353bc4a1631be7c8196e61ae75645869b3"
+        },
+        "arm64": {
+            "url": "https://github.com/AnInsomniacy/rayburst/releases/download/v4.1.4-beta.1/Rayburst_4.1.4-beta.1_arm64-setup.exe#/dl.7z",
+            "hash": "244e4628c09ed31b2ff230f298483a25293bd2c041c59c0bbd1abf29a2d4c0b2"
+        }
+    },
+    "pre_install": "Remove-Item \"$dir\\`$*\", \"$dir\\Uninst*\" -Force -Recurse -ErrorAction Ignore",
+    "shortcuts": [
+        [
+            "rayburst.exe",
+            "Rayburst (Beta)"
+        ]
+    ],
+    "checkver": {
+        "url": "https://github.com/AnInsomniacy/rayburst/releases.atom",
+        "regex": "releases/tag/v([\\w.-]+)"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/AnInsomniacy/rayburst/releases/download/v$version/Rayburst_$version_x64-setup.exe#/dl.7z",
+                "hash": {
+                    "url": "https://github.com/AnInsomniacy/rayburst/releases/expanded_assets/v$version",
+                    "regex": "(?s)Rayburst_$version_x64-setup\\.exe.*?sha256:($sha256)"
+                }
+            },
+            "arm64": {
+                "url": "https://github.com/AnInsomniacy/rayburst/releases/download/v$version/Rayburst_$version_arm64-setup.exe#/dl.7z",
+                "hash": {
+                    "url": "https://github.com/AnInsomniacy/rayburst/releases/expanded_assets/v$version",
+                    "regex": "(?s)Rayburst_$version_arm64-setup\\.exe.*?sha256:($sha256)"
+                }
+            }
+        }
+    }
+}
