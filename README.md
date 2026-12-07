@@ -35,7 +35,7 @@ scoop install personal/<软件名>
 | [maaend](https://maaend.com) | `3.4.0` | MaaEnd 终末地小助手：基于视觉 AI 的「明日方舟：终末地」自动化工具 | `scoop install personal/maaend` |
 | [mtools](https://github.com/HG-ha/MTools) | `0.2.6` | 集成了音视频处理、图片编辑、文本操作、编码工具与 AI 增强功能的多功能桌面工具集 | `scoop install personal/mtools` |
 | [musictag](https://github.com/zsxink/MusicTag) | `0.2.3` | 逐首为本地 FLAC/MP3 补全元数据（歌名/专辑/封面/歌词）的跨平台桌面工具 | `scoop install personal/musictag` |
-| [ok-ww](https://ok-script.com/ok-ww) | `3.8.20` | 鸣潮 后台自动战斗 自动刷声骸 一键日常 \| Automation for Wuthering Waves | `scoop install personal/ok-ww` |
+| [ok-ww](https://ok-script.com/ok-ww) | `3.8.21` | 鸣潮 后台自动战斗 自动刷声骸 一键日常 \| Automation for Wuthering Waves | `scoop install personal/ok-ww` |
 | [optimizerduck](https://github.com/itsfatduck/optimizerDuck) | `2.30.0` | Free, open-source Windows optimization tool for performance, privacy, and simplicity. | `scoop install personal/optimizerduck` |
 | [pane](https://github.com/LBEILC/Pane) | `1.4.1` | Windows 11 上的磨砂玻璃效率工具：启动器、剪贴板、鼠标手势、超级面板、AI | `scoop install personal/pane` |
 | [pixez](https://github.com/Notsfsssf/pixez-flutter) | `0.9.114` | 一个支持免代理直连及查看动图的第三方 Pixiv Flutter 客户端 | `scoop install personal/pixez` |
