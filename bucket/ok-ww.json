@@ -1,12 +1,12 @@
 {
-    "version": "3.8.20",
+    "version": "3.8.21",
     "description": "鸣潮 后台自动战斗 自动刷声骸 一键日常 | Automation for Wuthering Waves",
     "homepage": "https://ok-script.com/ok-ww",
     "license": "AGPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ok-oldking/ok-wuthering-waves/releases/download/v3.8.20/ok-ww-win32-China-3.8.20.7z",
-            "hash": "2e76b24849b9003905e08e44980659200d3c58fa632220ed98d4bccfc56199d1"
+            "url": "https://github.com/ok-oldking/ok-wuthering-waves/releases/download/v3.8.21/ok-ww-win32-China-3.8.21.7z",
+            "hash": "6a721cbe3059787e0756e043881bea4d63e0629036a11b6db2b98de27156e905"
         }
     },
     "shortcuts": [
