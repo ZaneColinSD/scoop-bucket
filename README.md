@@ -45,6 +45,7 @@ scoop install personal/<软件名>
 | [pulse](https://github.com/jimmgreen/pulse) | `1.0.62` | 为 Windows 打造的现代文件管理器，让浏览、搜索和整理文件更顺手。 | `scoop install personal/pulse` |
 | [qqfavoriteextract](https://github.com/VanillaNahida/QQFavoriteExtract) | `1.5.6` | 使用 Python + Qt6 + QFluentWidgets 构建的现代化 QQ 表情包提取工具 | `scoop install personal/qqfavoriteextract` |
 | [rayburst-beta](https://rayburst.pages.dev) | `4.1.4-beta.2` | Rayburst Beta（追踪最新 Beta 与正式版）— 现代化开源下载管理器 | `scoop install personal/rayburst-beta` |
+| [unsloth-studio](https://unsloth.ai/) | `0.1.930-beta` | Unsloth Studio Desktop — Local LLM fine-tuning, inference, and GGUF training studio by Unsloth AI | `scoop install personal/unsloth-studio` |
 <!-- APPS_TABLE_END -->
 
 ## 说明与维护边界

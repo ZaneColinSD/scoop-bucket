@@ -1,0 +1,45 @@
+{
+    "version": "0.1.930-beta",
+    "description": "Unsloth Studio Desktop — Local LLM fine-tuning, inference, and GGUF training studio by Unsloth AI",
+    "homepage": "https://unsloth.ai/",
+    "license": "AGPL-3.0-only",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/unslothai/unsloth/releases/download/v0.1.930-beta/Unsloth-Desktop-Windows-x64.exe#/dl.7z",
+            "hash": "6bf36f3540f4bb516a13686eb541557be59ab9bacdfdd8fc3f18825f5e42b9b8"
+        },
+        "arm64": {
+            "url": "https://github.com/unslothai/unsloth/releases/download/v0.1.930-beta/Unsloth-Desktop-Windows-ARM64.exe#/dl.7z",
+            "hash": "705be95f97c03025e61e593768ef046ab11ad5de0200f91108d4a3a3b4651525"
+        }
+    },
+    "pre_install": "Remove-Item \"$dir\\`$*\", \"$dir\\Uninst*\" -Force -Recurse -ErrorAction Ignore",
+    "shortcuts": [
+        [
+            "unsloth-studio.exe",
+            "Unsloth Studio"
+        ]
+    ],
+    "checkver": {
+        "url": "https://github.com/unslothai/unsloth/releases/latest/download/latest.json",
+        "jsonpath": "$.version"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/unslothai/unsloth/releases/download/v$version/Unsloth-Desktop-Windows-x64.exe#/dl.7z",
+                "hash": {
+                    "url": "https://github.com/unslothai/unsloth/releases/expanded_assets/v$version",
+                    "regex": "(?s)Unsloth-Desktop-Windows-x64\\.exe.*?sha256:($sha256)"
+                }
+            },
+            "arm64": {
+                "url": "https://github.com/unslothai/unsloth/releases/download/v$version/Unsloth-Desktop-Windows-ARM64.exe#/dl.7z",
+                "hash": {
+                    "url": "https://github.com/unslothai/unsloth/releases/expanded_assets/v$version",
+                    "regex": "(?s)Unsloth-Desktop-Windows-ARM64\\.exe.*?sha256:($sha256)"
+                }
+            }
+        }
+    }
+}
