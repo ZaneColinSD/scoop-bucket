@@ -35,17 +35,17 @@ scoop install personal/<软件名>
 | [maa](https://maa.plus) | `6.23.3` | 《明日方舟》小助手，全日常一键长草！\| A one-click tool for the daily tasks of Arknights, supporting all clients. | `scoop install personal/maa` |
 | [maaend](https://maaend.com) | `3.4.0` | MaaEnd 终末地小助手：基于视觉 AI 的「明日方舟：终末地」自动化工具 | `scoop install personal/maaend` |
 | [magpie-experimental](https://github.com/SAOG0721/Magpie) | `0.7.1-experimental` | 大力喜鹊 (Magpie Experimental by SAOG0721) — 支持 DLSS/FSR/XeSS、帧生成、DLSSNR 与 RTX Video 的窗口缩放实验版 | `scoop install personal/magpie-experimental` |
-| [mtools](https://github.com/HG-ha/MTools) | `0.2.17` | 集成了音视频处理、图片编辑、文本操作、编码工具与 AI 增强功能的多功能桌面工具集 | `scoop install personal/mtools` |
+| [mtools](https://github.com/HG-ha/MTools) | `0.2.19` | 集成了音视频处理、图片编辑、文本操作、编码工具与 AI 增强功能的多功能桌面工具集 | `scoop install personal/mtools` |
 | [musictag](https://github.com/zsxink/MusicTag) | `0.2.3` | 逐首为本地 FLAC/MP3 补全元数据（歌名/专辑/封面/歌词）的跨平台桌面工具 | `scoop install personal/musictag` |
 | [ok-ww](https://ok-script.com/ok-ww) | `3.8.21` | 鸣潮 后台自动战斗 自动刷声骸 一键日常 \| Automation for Wuthering Waves | `scoop install personal/ok-ww` |
 | [optimizerduck](https://github.com/itsfatduck/optimizerDuck) | `2.30.0` | Free, open-source Windows optimization tool for performance, privacy, and simplicity. | `scoop install personal/optimizerduck` |
-| [optiscaler-nightly](https://github.com/optiscaler/OptiScaler-nightly) | `10.0.0-pre1.20261209.a00b7229` | OptiScaler Nightly 帧生成与超分模组每日构建包 | `scoop install personal/optiscaler-nightly` |
+| [optiscaler-nightly](https://github.com/optiscaler/OptiScaler-nightly) | `10.0.0-pre1.20261210.37171d11` | OptiScaler Nightly 帧生成与超分模组每日构建包 | `scoop install personal/optiscaler-nightly` |
 | [pane](https://github.com/LBEILC/Pane) | `1.4.1` | Windows 11 上的磨砂玻璃效率工具：启动器、剪贴板、鼠标手势、超级面板、AI | `scoop install personal/pane` |
 | [pixez](https://github.com/Notsfsssf/pixez-flutter) | `0.9.114` | 一个支持免代理直连及查看动图的第三方 Pixiv Flutter 客户端 | `scoop install personal/pixez` |
 | [pulse](https://github.com/jimmgreen/pulse) | `1.0.62` | 为 Windows 打造的现代文件管理器，让浏览、搜索和整理文件更顺手。 | `scoop install personal/pulse` |
 | [qqfavoriteextract](https://github.com/VanillaNahida/QQFavoriteExtract) | `1.5.6` | 使用 Python + Qt6 + QFluentWidgets 构建的现代化 QQ 表情包提取工具 | `scoop install personal/qqfavoriteextract` |
 | [rayburst-beta](https://rayburst.pages.dev) | `4.1.4-beta.2` | Rayburst Beta（追踪最新 Beta 与正式版）— 现代化开源下载管理器 | `scoop install personal/rayburst-beta` |
-| [unsloth-studio](https://unsloth.ai/) | `0.1.931-beta` | Unsloth Studio Desktop — Local LLM fine-tuning, inference, and GGUF training studio by Unsloth AI | `scoop install personal/unsloth-studio` |
+| [unsloth-studio](https://unsloth.ai/) | `0.1.932-beta` | Unsloth Studio Desktop — Local LLM fine-tuning, inference, and GGUF training studio by Unsloth AI | `scoop install personal/unsloth-studio` |
 <!-- APPS_TABLE_END -->
 
 ## 说明与维护边界
