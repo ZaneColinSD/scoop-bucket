@@ -38,6 +38,7 @@ scoop install personal/<软件名>
 | [mtools](https://github.com/HG-ha/MTools) | `0.2.25` | 集成了音视频处理、图片编辑、文本操作、编码工具与 AI 增强功能的多功能桌面工具集 | `scoop install personal/mtools` |
 | [musictag](https://github.com/zsxink/MusicTag) | `0.2.3` | 逐首为本地 FLAC/MP3 补全元数据（歌名/专辑/封面/歌词）的跨平台桌面工具 | `scoop install personal/musictag` |
 | [ok-ww](https://ok-script.com/ok-ww) | `3.8.21` | 鸣潮 后台自动战斗 自动刷声骸 一键日常 \| Automation for Wuthering Waves | `scoop install personal/ok-ww` |
+| [opensense](https://github.com/archivesteak/opensense) | `0.3.6` | 适用于 Acer Nitro 与 Predator 笔记本的风扇、性能与灯效控制工具（NitroSense / PredatorSense 开源替代） | `scoop install personal/opensense` |
 | [optimizerduck](https://github.com/itsfatduck/optimizerDuck) | `2.30.0` | Free, open-source Windows optimization tool for performance, privacy, and simplicity. | `scoop install personal/optimizerduck` |
 | [optiscaler-nightly](https://github.com/optiscaler/OptiScaler-nightly) | `10.0.0-pre1.20261212.30145a5d` | OptiScaler Nightly 帧生成与超分模组每日构建包 | `scoop install personal/optiscaler-nightly` |
 | [pane](https://github.com/LBEILC/Pane) | `2.0.0` | Windows 11 上的磨砂玻璃效率工具：启动器、剪贴板、鼠标手势、超级面板、AI | `scoop install personal/pane` |

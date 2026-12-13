@@ -1,0 +1,35 @@
+{
+    "version": "0.3.6",
+    "description": "适用于 Acer Nitro 与 Predator 笔记本的风扇、性能与灯效控制工具（NitroSense / PredatorSense 开源替代）",
+    "homepage": "https://github.com/archivesteak/opensense",
+    "license": "GPL-3.0-or-later",
+    "notes": [
+        "Portable copy runs elevated and stores settings in %APPDATA%\\OpenSense and %ProgramData%\\OpenSense.",
+        "PawnIO driver is not bundled in the portable zip; install PawnIO separately for direct CPU temperature reading."
+    ],
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/archivesteak/opensense/releases/download/v0.3.6/OpenSense-0.3.6-Portable-x64.zip",
+            "hash": "62bf01d2efecfc64877d4287667d2cd62af1e52b2747b084f73c79157b03bc5c"
+        }
+    },
+    "extract_dir": "OpenSense",
+    "shortcuts": [
+        [
+            "OpenSense.exe",
+            "OpenSense"
+        ]
+    ],
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/archivesteak/opensense/releases/download/v$version/OpenSense-$version-Portable-x64.zip"
+            }
+        },
+        "hash": {
+            "url": "https://github.com/archivesteak/opensense/releases/expanded_assets/v$version",
+            "regex": "(?s)OpenSense-$version-Portable-x64\\.zip.*?sha256:($sha256)"
+        }
+    }
+}
