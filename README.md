@@ -28,14 +28,14 @@ scoop install personal/<软件名>
 | [arknights-frame-assistant](https://github.com/CloudTracey/arknights-frame-assistant) | `2.3.4` | 明日方舟帧操小助手 (ArknightsFrameAssistant / AFA)，提供全按键自定义与高精度操作 | `scoop install personal/arknights-frame-assistant` |
 | [arkpets](https://github.com/isHarryh/Ark-Pets) | `3.14.0` | Arknights Desktop Pets \| 明日方舟桌宠 (ArkPets) | `scoop install personal/arkpets` |
 | [astrbot-desktop](https://github.com/AstrBotDevs/AstrBot-desktop) | `4.30.4` | The desktop edition of AstrBot, designed for fast local installation and convenient access to ChatUI and plugins. | `scoop install personal/astrbot-desktop` |
-| [flclash-pre](https://github.com/concord-net/FlClash) | `0.9.6-pre.3.1` | FlClash 尝鲜版（追踪最新 Release 与 Pre-release）— 基于 ClashMeta 的多平台代理客户端 | `scoop install personal/flclash-pre` |
+| [flclash-pre](https://github.com/concord-net/FlClash) | `0.9.6-pre.4` | FlClash 尝鲜版（追踪最新 Release 与 Pre-release）— 基于 ClashMeta 的多平台代理客户端 | `scoop install personal/flclash-pre` |
 | [folia](https://github.com/chthollyphile/folia-major) | `0.8.4` | 专注于绚丽歌词动画效果的多平台本地/在线音乐播放器 | `scoop install personal/folia` |
 | [game-cheats-manager](https://github.com/dyang886/Game-Cheats-Manager) | `2.5.5` | Easily download and manage single-player game cheats for your convenience. | `scoop install personal/game-cheats-manager` |
 | [light-c](https://www.lightc.app/) | `2.19.5` | 免费、极简、轻量且高性能的 C 盘清理工具 | `scoop install personal/light-c` |
 | [maa](https://maa.plus) | `6.23.4` | 《明日方舟》小助手，全日常一键长草！\| A one-click tool for the daily tasks of Arknights, supporting all clients. | `scoop install personal/maa` |
 | [maaend](https://maaend.com) | `3.5.0` | MaaEnd 终末地小助手：基于视觉 AI 的「明日方舟：终末地」自动化工具 | `scoop install personal/maaend` |
 | [magpie-experimental](https://github.com/SAOG0721/Magpie) | `0.7.1-experimental` | 大力喜鹊 (Magpie Experimental by SAOG0721) — 支持 DLSS/FSR/XeSS、帧生成、DLSSNR 与 RTX Video 的窗口缩放实验版 | `scoop install personal/magpie-experimental` |
-| [mtools](https://github.com/HG-ha/MTools) | `0.2.25` | 集成了音视频处理、图片编辑、文本操作、编码工具与 AI 增强功能的多功能桌面工具集 | `scoop install personal/mtools` |
+| [mtools](https://github.com/HG-ha/MTools) | `0.2.26` | 集成了音视频处理、图片编辑、文本操作、编码工具与 AI 增强功能的多功能桌面工具集 | `scoop install personal/mtools` |
 | [musictag](https://github.com/zsxink/MusicTag) | `0.2.3` | 逐首为本地 FLAC/MP3 补全元数据（歌名/专辑/封面/歌词）的跨平台桌面工具 | `scoop install personal/musictag` |
 | [ok-ww](https://ok-script.com/ok-ww) | `3.8.21` | 鸣潮 后台自动战斗 自动刷声骸 一键日常 \| Automation for Wuthering Waves | `scoop install personal/ok-ww` |
 | [opensense](https://github.com/archivesteak/opensense) | `0.3.6` | 适用于 Acer Nitro 与 Predator 笔记本的风扇、性能与灯效控制工具（NitroSense / PredatorSense 开源替代） | `scoop install personal/opensense` |
