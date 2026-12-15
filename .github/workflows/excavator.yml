@@ -3,8 +3,8 @@ name: Excavator
 on:
   workflow_dispatch:
   schedule:
-    # run every 4 hours
-    - cron: '20 */4 * * *'
+    # run every 2 hours on an off-peak minute to counter GitHub Actions schedule drops
+    - cron: '37 */2 * * *'
 
 permissions:
   contents: write

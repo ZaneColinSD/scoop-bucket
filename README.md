@@ -5,7 +5,7 @@
 
 个人维护的 [Scoop](https://scoop.sh) 第三方软件源，用于收录**仅发布在 GitHub Releases、暂未被 Scoop 官方源（`main` / `extras`）或 WinGet 收录的自用 Windows 开源软件**，配合 Scoop 与 [UniGetUI](https://github.com/devolutions/unigetui) 实现统一的自动化更新管理。
 
-仓库内的 GitHub Actions（`Excavator`）每 4 小时自动巡检一次上游 Releases，自动更新版本号、下载链接与校验哈希。
+仓库内的 GitHub Actions（`Excavator`）定时自动巡检上游 Releases，自动更新版本号、下载链接与校验哈希。
 
 ## 使用方法
 
