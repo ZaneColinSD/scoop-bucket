@@ -20,9 +20,9 @@ scoop install personal/<软件名>
 
 ## 已收录软件
 
+<!-- APPS_TABLE_START -->
 | 软件 | 当前版本 | 简介 | 安装命令 |
 | :--- | :--- | :--- | :--- |
-<!-- APPS_TABLE_START -->
 | [anr](https://apexcompute.com/neural-rendering) | `V.B20` | Apex Neural Rendering (ANR) 帧生成模组完整包（含 OptiScaler） | `scoop install personal/anr` |
 | [arke](https://github.com/Koimsurai/Arke) | `0.13.0` | A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI. | `scoop install personal/arke` |
 | [arknights-frame-assistant](https://github.com/CloudTracey/arknights-frame-assistant) | `2.3.4` | 明日方舟帧操小助手 (ArknightsFrameAssistant / AFA)，提供全按键自定义与高精度操作 | `scoop install personal/arknights-frame-assistant` |

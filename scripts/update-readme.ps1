@@ -21,7 +21,7 @@ foreach ($file in $manifests) {
 
 $table = $lines -join "`r`n"
 $readme = [System.IO.File]::ReadAllText($readmePath, $utf8NoBom)
-$pattern = '(?s)(<!-- APPS_TABLE_START -->\r?\n).*?(\r?\n<!-- APPS_TABLE_END -->)'
+$pattern = '(?s)(<!-- APPS_TABLE_START -->\r?\n\|[^\r\n]+\r?\n\|[^\r\n]+\r?\n).*?(\r?\n<!-- APPS_TABLE_END -->)'
 
 if ($readme -notmatch $pattern) {
     throw 'APPS_TABLE markers not found in README.md'
