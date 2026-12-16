@@ -24,7 +24,7 @@ scoop install personal/<软件名>
 | 软件 | 当前版本 | 简介 | 安装命令 |
 | :--- | :--- | :--- | :--- |
 | [anr](https://apexcompute.com/neural-rendering) | `V.B20` | Apex Neural Rendering (ANR) 帧生成模组完整包（含 OptiScaler） | `scoop install personal/anr` |
-| [arke](https://github.com/Koimsurai/Arke) | `0.13.1` | A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI. | `scoop install personal/arke` |
+| [arke](https://github.com/Koimsurai/Arke) | `0.13.2` | A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI. | `scoop install personal/arke` |
 | [arknights-frame-assistant](https://github.com/CloudTracey/arknights-frame-assistant) | `2.3.5` | 明日方舟帧操小助手 (ArknightsFrameAssistant / AFA)，提供全按键自定义与高精度操作 | `scoop install personal/arknights-frame-assistant` |
 | [arkpets](https://github.com/isHarryh/Ark-Pets) | `3.14.0` | Arknights Desktop Pets \| 明日方舟桌宠 (ArkPets) | `scoop install personal/arkpets` |
 | [astrbot-desktop](https://github.com/AstrBotDevs/AstrBot-desktop) | `4.30.4` | The desktop edition of AstrBot, designed for fast local installation and convenient access to ChatUI and plugins. | `scoop install personal/astrbot-desktop` |
@@ -35,12 +35,12 @@ scoop install personal/<软件名>
 | [maa](https://maa.plus) | `6.23.4` | 《明日方舟》小助手，全日常一键长草！\| A one-click tool for the daily tasks of Arknights, supporting all clients. | `scoop install personal/maa` |
 | [maaend](https://maaend.com) | `3.5.0` | MaaEnd 终末地小助手：基于视觉 AI 的「明日方舟：终末地」自动化工具 | `scoop install personal/maaend` |
 | [magpie-experimental](https://github.com/SAOG0721/Magpie) | `0.7.1-experimental` | 大力喜鹊 (Magpie Experimental by SAOG0721) — 支持 DLSS/FSR/XeSS、帧生成、DLSSNR 与 RTX Video 的窗口缩放实验版 | `scoop install personal/magpie-experimental` |
-| [mtools](https://github.com/HG-ha/MTools) | `0.2.29` | 集成了音视频处理、图片编辑、文本操作、编码工具与 AI 增强功能的多功能桌面工具集 | `scoop install personal/mtools` |
+| [mtools](https://github.com/HG-ha/MTools) | `0.2.30` | 集成了音视频处理、图片编辑、文本操作、编码工具与 AI 增强功能的多功能桌面工具集 | `scoop install personal/mtools` |
 | [musictag](https://github.com/zsxink/MusicTag) | `0.2.3` | 逐首为本地 FLAC/MP3 补全元数据（歌名/专辑/封面/歌词）的跨平台桌面工具 | `scoop install personal/musictag` |
 | [ok-ww](https://ok-script.com/ok-ww) | `3.8.21` | 鸣潮 后台自动战斗 自动刷声骸 一键日常 \| Automation for Wuthering Waves | `scoop install personal/ok-ww` |
 | [opensense](https://github.com/archivesteak/opensense) | `0.3.6` | 适用于 Acer Nitro 与 Predator 笔记本的风扇、性能与灯效控制工具（NitroSense / PredatorSense 开源替代） | `scoop install personal/opensense` |
 | [optimizerduck](https://github.com/itsfatduck/optimizerDuck) | `2.30.0` | Free, open-source Windows optimization tool for performance, privacy, and simplicity. | `scoop install personal/optimizerduck` |
-| [optiscaler-nightly](https://github.com/optiscaler/OptiScaler-nightly) | `10.0.0-pre1.20261215.4b87faaa` | OptiScaler Nightly 帧生成与超分模组每日构建包 | `scoop install personal/optiscaler-nightly` |
+| [optiscaler-nightly](https://github.com/optiscaler/OptiScaler-nightly) | `10.0.0-pre1.20261216.dc0e2a1f` | OptiScaler Nightly 帧生成与超分模组每日构建包 | `scoop install personal/optiscaler-nightly` |
 | [pane](https://github.com/LBEILC/Pane) | `2.0.0` | Windows 11 上的磨砂玻璃效率工具：启动器、剪贴板、鼠标手势、超级面板、AI | `scoop install personal/pane` |
 | [pixez](https://github.com/Notsfsssf/pixez-flutter) | `0.9.115` | 一个支持免代理直连及查看动图的第三方 Pixiv Flutter 客户端 | `scoop install personal/pixez` |
 | [pulse](https://github.com/jimmgreen/pulse) | `1.0.64` | 为 Windows 打造的现代文件管理器，让浏览、搜索和整理文件更顺手。 | `scoop install personal/pulse` |
