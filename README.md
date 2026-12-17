@@ -28,7 +28,7 @@ scoop install personal/<软件名>
 | [arknights-frame-assistant](https://github.com/CloudTracey/arknights-frame-assistant) | `2.3.5` | 明日方舟帧操小助手 (ArknightsFrameAssistant / AFA)，提供全按键自定义与高精度操作 | `scoop install personal/arknights-frame-assistant` |
 | [arkpets](https://github.com/isHarryh/Ark-Pets) | `3.14.0` | Arknights Desktop Pets \| 明日方舟桌宠 (ArkPets) | `scoop install personal/arkpets` |
 | [astrbot-desktop](https://github.com/AstrBotDevs/AstrBot-desktop) | `4.30.5` | The desktop edition of AstrBot, designed for fast local installation and convenient access to ChatUI and plugins. | `scoop install personal/astrbot-desktop` |
-| [flclash-pre](https://github.com/concord-net/FlClash) | `0.9.6` | FlClash 尝鲜版（追踪最新 Release 与 Pre-release）— 基于 ClashMeta 的多平台代理客户端 | `scoop install personal/flclash-pre` |
+| [flclash-pre](https://github.com/concord-net/FlClash) | `0.9.7-pre.1.1` | FlClash 尝鲜版（追踪最新 Release 与 Pre-release）— 基于 ClashMeta 的多平台代理客户端 | `scoop install personal/flclash-pre` |
 | [folia](https://github.com/chthollyphile/folia-major) | `0.8.4` | 专注于绚丽歌词动画效果的多平台本地/在线音乐播放器 | `scoop install personal/folia` |
 | [game-cheats-manager](https://github.com/dyang886/Game-Cheats-Manager) | `2.5.5` | Easily download and manage single-player game cheats for your convenience. | `scoop install personal/game-cheats-manager` |
 | [light-c](https://www.lightc.app/) | `2.19.5` | 免费、极简、轻量且高性能的 C 盘清理工具 | `scoop install personal/light-c` |
@@ -45,8 +45,8 @@ scoop install personal/<软件名>
 | [pixez](https://github.com/Notsfsssf/pixez-flutter) | `0.9.115` | 一个支持免代理直连及查看动图的第三方 Pixiv Flutter 客户端 | `scoop install personal/pixez` |
 | [pulse](https://github.com/jimmgreen/pulse) | `1.0.64` | 为 Windows 打造的现代文件管理器，让浏览、搜索和整理文件更顺手。 | `scoop install personal/pulse` |
 | [qqfavoriteextract](https://github.com/VanillaNahida/QQFavoriteExtract) | `1.5.6` | 使用 Python + Qt6 + QFluentWidgets 构建的现代化 QQ 表情包提取工具 | `scoop install personal/qqfavoriteextract` |
-| [rayburst-beta](https://rayburst.pages.dev) | `4.1.4-beta.3` | Rayburst Beta（追踪最新 Beta 与正式版）— 现代化开源下载管理器 | `scoop install personal/rayburst-beta` |
-| [unsloth-studio](https://unsloth.ai/) | `0.1.935-beta` | Unsloth Studio Desktop — Local LLM fine-tuning, inference, and GGUF training studio by Unsloth AI | `scoop install personal/unsloth-studio` |
+| [rayburst-beta](https://rayburst.pages.dev) | `4.1.4` | Rayburst Beta（追踪最新 Beta 与正式版）— 现代化开源下载管理器 | `scoop install personal/rayburst-beta` |
+| [unsloth-studio](https://unsloth.ai/) | `0.1.936-beta` | Unsloth Studio Desktop — Local LLM fine-tuning, inference, and GGUF training studio by Unsloth AI | `scoop install personal/unsloth-studio` |
 <!-- APPS_TABLE_END -->
 
 ## 说明与维护边界
