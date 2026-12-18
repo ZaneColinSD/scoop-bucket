@@ -33,7 +33,7 @@ scoop install personal/<软件名>
 | [game-cheats-manager](https://github.com/dyang886/Game-Cheats-Manager) | `2.5.5` | Easily download and manage single-player game cheats for your convenience. | `scoop install personal/game-cheats-manager` |
 | [light-c](https://www.lightc.app/) | `2.20.0` | 免费、极简、轻量且高性能的 C 盘清理工具 | `scoop install personal/light-c` |
 | [maa](https://maa.plus) | `6.23.5` | 《明日方舟》小助手，全日常一键长草！\| A one-click tool for the daily tasks of Arknights, supporting all clients. | `scoop install personal/maa` |
-| [maaend](https://maaend.com) | `3.5.0` | MaaEnd 终末地小助手：基于视觉 AI 的「明日方舟：终末地」自动化工具 | `scoop install personal/maaend` |
+| [maaend](https://maaend.com) | `3.6.0` | MaaEnd 终末地小助手：基于视觉 AI 的「明日方舟：终末地」自动化工具 | `scoop install personal/maaend` |
 | [magpie-experimental](https://github.com/SAOG0721/Magpie) | `0.7.1-experimental` | 大力喜鹊 (Magpie Experimental by SAOG0721) — 支持 DLSS/FSR/XeSS、帧生成、DLSSNR 与 RTX Video 的窗口缩放实验版 | `scoop install personal/magpie-experimental` |
 | [mtools](https://github.com/HG-ha/MTools) | `0.2.30` | 集成了音视频处理、图片编辑、文本操作、编码工具与 AI 增强功能的多功能桌面工具集 | `scoop install personal/mtools` |
 | [musictag](https://github.com/zsxink/MusicTag) | `0.2.3` | 逐首为本地 FLAC/MP3 补全元数据（歌名/专辑/封面/歌词）的跨平台桌面工具 | `scoop install personal/musictag` |
