@@ -1,5 +1,5 @@
 {
-    "version": "10.0.0-pre1.20261218.2af1ea01",
+    "version": "10.0.0-pre1.20261219.b5b4ec1c",
     "description": "OptiScaler Nightly 帧生成与超分模组每日构建包",
     "homepage": "https://github.com/optiscaler/OptiScaler-nightly",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/optiscaler/OptiScaler-nightly/releases/download/nightly-20261218/OptiScaler_v10.0.0-pre1_20261218_2af1ea01.7z",
-            "hash": "ae43dc1cdaf441e6ff400e90f7dd8566b01e2b8f4461e807c2fa33ac75dbf8af"
+            "url": "https://github.com/optiscaler/OptiScaler-nightly/releases/download/nightly-20261219/OptiScaler_v10.0.0-pre1_20261219_b5b4ec1c.7z",
+            "hash": "5de9662ed36ba40817214f67ac1383e1ed10b7b977516d24d2235786922b5718"
         }
     },
     "checkver": {
