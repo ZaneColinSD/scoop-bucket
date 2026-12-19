@@ -28,7 +28,8 @@ scoop install personal/<软件名>
 | [arknights-frame-assistant](https://github.com/CloudTracey/arknights-frame-assistant) | `2.3.5` | 明日方舟帧操小助手 (ArknightsFrameAssistant / AFA)，提供全按键自定义与高精度操作 | `scoop install personal/arknights-frame-assistant` |
 | [arkpets](https://github.com/isHarryh/Ark-Pets) | `3.14.0` | Arknights Desktop Pets \| 明日方舟桌宠 (ArkPets) | `scoop install personal/arkpets` |
 | [astrbot-desktop](https://github.com/AstrBotDevs/AstrBot-desktop) | `4.30.5` | The desktop edition of AstrBot, designed for fast local installation and convenient access to ChatUI and plugins. | `scoop install personal/astrbot-desktop` |
-| [flclash-pre](https://github.com/concord-net/FlClash) | `0.9.7-pre.1.1` | FlClash 尝鲜版（追踪最新 Release 与 Pre-release）— 基于 ClashMeta 的多平台代理客户端 | `scoop install personal/flclash-pre` |
+| [expiliplus](https://github.com/sanshanhyo/ExPiliPlus) | `1.0.3` | 使用 Flutter 开发的哔哩哔哩第三方客户端，基于 PiliPlus 二次开发，探索更多个性化与实验性功能 | `scoop install personal/expiliplus` |
+| [flclash-pre](https://github.com/concord-net/FlClash) | `0.9.7-pre.2` | FlClash 尝鲜版（追踪最新 Release 与 Pre-release）— 基于 ClashMeta 的多平台代理客户端 | `scoop install personal/flclash-pre` |
 | [folia](https://github.com/chthollyphile/folia-major) | `0.8.4` | 专注于绚丽歌词动画效果的多平台本地/在线音乐播放器 | `scoop install personal/folia` |
 | [game-cheats-manager](https://github.com/dyang886/Game-Cheats-Manager) | `2.5.5` | Easily download and manage single-player game cheats for your convenience. | `scoop install personal/game-cheats-manager` |
 | [light-c](https://www.lightc.app/) | `2.20.0` | 免费、极简、轻量且高性能的 C 盘清理工具 | `scoop install personal/light-c` |
