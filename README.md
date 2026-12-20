@@ -30,6 +30,7 @@ scoop install personal/<软件名>
 | [astrbot-desktop](https://github.com/AstrBotDevs/AstrBot-desktop) | `4.30.5` | The desktop edition of AstrBot, designed for fast local installation and convenient access to ChatUI and plugins. | `scoop install personal/astrbot-desktop` |
 | [expiliplus](https://github.com/sanshanhyo/ExPiliPlus) | `1.0.3` | 使用 Flutter 开发的哔哩哔哩第三方客户端，基于 PiliPlus 二次开发，探索更多个性化与实验性功能 | `scoop install personal/expiliplus` |
 | [flclash-pre](https://github.com/concord-net/FlClash) | `0.9.7-pre.2` | FlClash 尝鲜版（追踪最新 Release 与 Pre-release）— 基于 ClashMeta 的多平台代理客户端 | `scoop install personal/flclash-pre` |
+| [fluidcursor](https://github.com/lyfiiu/FluidCursor) | `1.1.3` | 轻量、GPU 加速的 Windows 动态变形指针与流光拖尾桌面工具 | `scoop install personal/fluidcursor` |
 | [folia](https://github.com/chthollyphile/folia-major) | `0.8.4` | 专注于绚丽歌词动画效果的多平台本地/在线音乐播放器 | `scoop install personal/folia` |
 | [game-cheats-manager](https://github.com/dyang886/Game-Cheats-Manager) | `2.5.5` | Easily download and manage single-player game cheats for your convenience. | `scoop install personal/game-cheats-manager` |
 | [light-c](https://www.lightc.app/) | `2.20.0` | 免费、极简、轻量且高性能的 C 盘清理工具 | `scoop install personal/light-c` |
