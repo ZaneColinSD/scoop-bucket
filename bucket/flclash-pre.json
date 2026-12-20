@@ -1,16 +1,16 @@
 {
-    "version": "0.9.7-pre.2",
+    "version": "0.9.7",
     "description": "FlClash 尝鲜版（追踪最新 Release 与 Pre-release）— 基于 ClashMeta 的多平台代理客户端",
     "homepage": "https://github.com/concord-net/FlClash",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.7-pre.2/FlClash-0.9.7-pre.2-windows-amd64-portable.zip",
-            "hash": "eb718064173494d4060df358fecb29b8232017a010153571982fd1256209a6d0"
+            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.7/FlClash-0.9.7-windows-amd64-portable.zip",
+            "hash": "701ecf2e6e26b3eb703f1adc32283a72319a1f7b1a24f49857794c94a667edad"
         },
         "arm64": {
-            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.7-pre.2/FlClash-0.9.7-pre.2-windows-arm64-portable.zip",
-            "hash": "c7eb380c4eed3c4624dd56352c275d8e1c2684c4d41ad8f84e6081fe3b380974"
+            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.7/FlClash-0.9.7-windows-arm64-portable.zip",
+            "hash": "893e1340450c64c6a9a09e25817e1fd4dbf1f2ac9d8b57559913abea644f261d"
         }
     },
     "shortcuts": [
