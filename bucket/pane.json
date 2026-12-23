@@ -1,12 +1,12 @@
 {
-    "version": "2.1.0",
+    "version": "2.2.0",
     "description": "Windows 11 上的磨砂玻璃效率工具：启动器、剪贴板、鼠标手势、超级面板、AI",
     "homepage": "https://github.com/LBEILC/Pane",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/LBEILC/Pane/releases/download/v2.1.0/Pane-Portable-2.1.0.zip",
-            "hash": "569647bccb11ccb93ae2f27ae497308fd2414858db6a3db36a8cf13da83f66ef"
+            "url": "https://github.com/LBEILC/Pane/releases/download/v2.2.0/Pane-Portable-2.2.0.zip",
+            "hash": "e292a220038227c93648e194c2b0101d25eb60efd1cba210e6c78fc9089110b7"
         }
     },
     "extract_dir": "Pane",
