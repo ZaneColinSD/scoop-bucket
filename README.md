@@ -33,7 +33,7 @@ scoop install personal/<软件名>
 | [fluidcursor](https://github.com/lyfiiu/FluidCursor) | `1.5.0` | 轻量、GPU 加速的 Windows 动态变形指针与流光拖尾桌面工具 | `scoop install personal/fluidcursor` |
 | [folia](https://github.com/chthollyphile/folia-major) | `0.8.4` | 专注于绚丽歌词动画效果的多平台本地/在线音乐播放器 | `scoop install personal/folia` |
 | [game-cheats-manager](https://github.com/dyang886/Game-Cheats-Manager) | `2.5.5` | Easily download and manage single-player game cheats for your convenience. | `scoop install personal/game-cheats-manager` |
-| [light-c](https://www.lightc.app/) | `2.20.0` | 免费、极简、轻量且高性能的 C 盘清理工具 | `scoop install personal/light-c` |
+| [light-c](https://www.lightc.app/) | `2.20.1` | 免费、极简、轻量且高性能的 C 盘清理工具 | `scoop install personal/light-c` |
 | [maa](https://maa.plus) | `6.23.5` | 《明日方舟》小助手，全日常一键长草！\| A one-click tool for the daily tasks of Arknights, supporting all clients. | `scoop install personal/maa` |
 | [maaend](https://maaend.com) | `3.6.0` | MaaEnd 终末地小助手：基于视觉 AI 的「明日方舟：终末地」自动化工具 | `scoop install personal/maaend` |
 | [magpie-experimental](https://github.com/SAOG0721/Magpie) | `0.7.1-experimental` | 大力喜鹊 (Magpie Experimental by SAOG0721) — 支持 DLSS/FSR/XeSS、帧生成、DLSSNR 与 RTX Video 的窗口缩放实验版 | `scoop install personal/magpie-experimental` |
@@ -42,8 +42,8 @@ scoop install personal/<软件名>
 | [ok-ww](https://ok-script.com/ok-ww) | `3.8.21` | 鸣潮 后台自动战斗 自动刷声骸 一键日常 \| Automation for Wuthering Waves | `scoop install personal/ok-ww` |
 | [opensense](https://github.com/archivesteak/opensense) | `0.3.6` | 适用于 Acer Nitro 与 Predator 笔记本的风扇、性能与灯效控制工具（NitroSense / PredatorSense 开源替代） | `scoop install personal/opensense` |
 | [optimizerduck](https://github.com/itsfatduck/optimizerDuck) | `2.30.0` | Free, open-source Windows optimization tool for performance, privacy, and simplicity. | `scoop install personal/optimizerduck` |
-| [optiscaler-nightly](https://github.com/optiscaler/OptiScaler-nightly) | `10.0.0-pre1.20261222.b1efe62b` | OptiScaler Nightly 帧生成与超分模组每日构建包 | `scoop install personal/optiscaler-nightly` |
-| [pane](https://github.com/LBEILC/Pane) | `2.1.0` | Windows 11 上的磨砂玻璃效率工具：启动器、剪贴板、鼠标手势、超级面板、AI | `scoop install personal/pane` |
+| [optiscaler-nightly](https://github.com/optiscaler/OptiScaler-nightly) | `10.0.0-pre1.20261223.95629fa3` | OptiScaler Nightly 帧生成与超分模组每日构建包 | `scoop install personal/optiscaler-nightly` |
+| [pane](https://github.com/LBEILC/Pane) | `2.2.0` | Windows 11 上的磨砂玻璃效率工具：启动器、剪贴板、鼠标手势、超级面板、AI | `scoop install personal/pane` |
 | [pixez](https://github.com/Notsfsssf/pixez-flutter) | `0.9.115` | 一个支持免代理直连及查看动图的第三方 Pixiv Flutter 客户端 | `scoop install personal/pixez` |
 | [pulse](https://github.com/jimmgreen/pulse) | `1.0.64` | 为 Windows 打造的现代文件管理器，让浏览、搜索和整理文件更顺手。 | `scoop install personal/pulse` |
 | [qqfavoriteextract](https://github.com/VanillaNahida/QQFavoriteExtract) | `1.5.6` | 使用 Python + Qt6 + QFluentWidgets 构建的现代化 QQ 表情包提取工具 | `scoop install personal/qqfavoriteextract` |
