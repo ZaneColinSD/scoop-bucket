@@ -35,7 +35,7 @@ scoop install personal/<软件名>
 | [game-cheats-manager](https://github.com/dyang886/Game-Cheats-Manager) | `2.5.5` | Easily download and manage single-player game cheats for your convenience. | `scoop install personal/game-cheats-manager` |
 | [light-c](https://www.lightc.app/) | `2.20.1` | 免费、极简、轻量且高性能的 C 盘清理工具 | `scoop install personal/light-c` |
 | [maa](https://maa.plus) | `6.23.5` | 《明日方舟》小助手，全日常一键长草！\| A one-click tool for the daily tasks of Arknights, supporting all clients. | `scoop install personal/maa` |
-| [maaend](https://maaend.com) | `3.6.0` | MaaEnd 终末地小助手：基于视觉 AI 的「明日方舟：终末地」自动化工具 | `scoop install personal/maaend` |
+| [maaend](https://maaend.com) | `3.7.0` | MaaEnd 终末地小助手：基于视觉 AI 的「明日方舟：终末地」自动化工具 | `scoop install personal/maaend` |
 | [magpie-experimental](https://github.com/SAOG0721/Magpie) | `0.7.1-experimental` | 大力喜鹊 (Magpie Experimental by SAOG0721) — 支持 DLSS/FSR/XeSS、帧生成、DLSSNR 与 RTX Video 的窗口缩放实验版 | `scoop install personal/magpie-experimental` |
 | [mtools](https://github.com/HG-ha/MTools) | `0.2.33` | 集成了音视频处理、图片编辑、文本操作、编码工具与 AI 增强功能的多功能桌面工具集 | `scoop install personal/mtools` |
 | [musictag](https://github.com/zsxink/MusicTag) | `0.2.3` | 逐首为本地 FLAC/MP3 补全元数据（歌名/专辑/封面/歌词）的跨平台桌面工具 | `scoop install personal/musictag` |
@@ -48,7 +48,7 @@ scoop install personal/<软件名>
 | [pulse](https://github.com/jimmgreen/pulse) | `1.0.64` | 为 Windows 打造的现代文件管理器，让浏览、搜索和整理文件更顺手。 | `scoop install personal/pulse` |
 | [qqfavoriteextract](https://github.com/VanillaNahida/QQFavoriteExtract) | `1.5.6` | 使用 Python + Qt6 + QFluentWidgets 构建的现代化 QQ 表情包提取工具 | `scoop install personal/qqfavoriteextract` |
 | [rayburst-beta](https://rayburst.pages.dev) | `4.1.4` | Rayburst Beta（追踪最新 Beta 与正式版）— 现代化开源下载管理器 | `scoop install personal/rayburst-beta` |
-| [unsloth-studio](https://unsloth.ai/) | `0.1.940-beta` | Unsloth Studio Desktop — Local LLM fine-tuning, inference, and GGUF training studio by Unsloth AI | `scoop install personal/unsloth-studio` |
+| [unsloth-studio](https://unsloth.ai/) | `0.1.942-beta` | Unsloth Studio Desktop — Local LLM fine-tuning, inference, and GGUF training studio by Unsloth AI | `scoop install personal/unsloth-studio` |
 <!-- APPS_TABLE_END -->
 
 ## 说明与维护边界
