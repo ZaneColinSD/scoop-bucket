@@ -1,12 +1,12 @@
 {
-    "version": "0.7.1-experimental",
+    "version": "0.7.2-experimental",
     "description": "大力喜鹊 (Magpie Experimental by SAOG0721) — 支持 DLSS/FSR/XeSS、帧生成、DLSSNR 与 RTX Video 的窗口缩放实验版",
     "homepage": "https://github.com/SAOG0721/Magpie",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/SAOG0721/Magpie/releases/download/v0.7.1-experimental/Magpie-Experimental-x64.zip",
-            "hash": "a043ab5af2629f0f87e7dcf69492789b2af63a4f4881b70f1ea5ad634e6a306c"
+            "url": "https://github.com/SAOG0721/Magpie/releases/download/v0.7.2-experimental/Magpie-Experimental-x64.zip",
+            "hash": "e83cee3f3fecb002563c4cf28dab94217b09064193a3f5f37f618a922df041b5"
         }
     },
     "extract_dir": "Magpie-Experimental-x64",
