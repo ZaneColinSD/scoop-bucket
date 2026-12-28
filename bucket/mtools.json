@@ -1,12 +1,12 @@
 {
-    "version": "0.2.36",
+    "version": "0.2.37",
     "description": "集成了音视频处理、图片编辑、文本操作、编码工具与 AI 增强功能的多功能桌面工具集",
     "homepage": "https://github.com/HG-ha/MTools",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/HG-ha/MTools/releases/download/v0.2.36/MTools_Windows_amd64.zip",
-            "hash": "35161772787cd41bb71ac0374f37ecedc47f9547c49b5a38e6ba1b819d5f28c1"
+            "url": "https://github.com/HG-ha/MTools/releases/download/v0.2.37/MTools_Windows_amd64.zip",
+            "hash": "a845c734be1a9b16026ac2b3190483d70ee7883a5384d7eab530ebe4f5a080d4"
         }
     },
     "shortcuts": [
