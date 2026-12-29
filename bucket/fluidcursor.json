@@ -1,12 +1,12 @@
 {
-    "version": "2.5.1",
+    "version": "2.5.2",
     "description": "轻量、GPU 加速的 Windows 动态变形指针与流光拖尾桌面工具",
     "homepage": "https://github.com/lyfiiu/FluidCursor",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/lyfiiu/FluidCursor/releases/download/v2.5.1/FluidCursor-win64-portable.zip",
-            "hash": "a79072a31c24db595c7f9b3c9842eb68f7cd5f7eb6da7f94e5bacb9cb73fae35"
+            "url": "https://github.com/lyfiiu/FluidCursor/releases/download/v2.5.2/FluidCursor-win64-portable.zip",
+            "hash": "869e7260763035d0fd12fe01530eedbd74543b9914055a37a2d34de921df9d47"
         }
     },
     "shortcuts": [
