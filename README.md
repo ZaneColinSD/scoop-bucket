@@ -30,10 +30,10 @@ scoop install personal/<软件名>
 | [astrbot-desktop](https://github.com/AstrBotDevs/AstrBot-desktop) | `4.30.5` | The desktop edition of AstrBot, designed for fast local installation and convenient access to ChatUI and plugins. | `scoop install personal/astrbot-desktop` |
 | [expiliplus](https://github.com/sanshanhyo/ExPiliPlus) | `1.0.3` | 使用 Flutter 开发的哔哩哔哩第三方客户端，基于 PiliPlus 二次开发，探索更多个性化与实验性功能 | `scoop install personal/expiliplus` |
 | [flclash-pre](https://github.com/concord-net/FlClash) | `0.9.8-pre.1.2` | FlClash 尝鲜版（追踪最新 Release 与 Pre-release）— 基于 ClashMeta 的多平台代理客户端 | `scoop install personal/flclash-pre` |
-| [fluidcursor](https://github.com/lyfiiu/FluidCursor) | `2.8.0` | 轻量、GPU 加速的 Windows 动态变形指针与流光拖尾桌面工具 | `scoop install personal/fluidcursor` |
+| [fluidcursor](https://github.com/lyfiiu/FluidCursor) | `2.9.0` | 轻量、GPU 加速的 Windows 动态变形指针与流光拖尾桌面工具 | `scoop install personal/fluidcursor` |
 | [folia](https://github.com/chthollyphile/folia-major) | `0.8.6` | 专注于绚丽歌词动画效果的多平台本地/在线音乐播放器 | `scoop install personal/folia` |
 | [game-cheats-manager](https://github.com/dyang886/Game-Cheats-Manager) | `2.5.5` | Easily download and manage single-player game cheats for your convenience. | `scoop install personal/game-cheats-manager` |
-| [light-c](https://www.lightc.app/) | `2.20.3` | 免费、极简、轻量且高性能的 C 盘清理工具 | `scoop install personal/light-c` |
+| [light-c](https://www.lightc.app/) | `2.20.4` | 免费、极简、轻量且高性能的 C 盘清理工具 | `scoop install personal/light-c` |
 | [maa](https://maa.plus) | `6.24.0` | 《明日方舟》小助手，全日常一键长草！\| A one-click tool for the daily tasks of Arknights, supporting all clients. | `scoop install personal/maa` |
 | [maaend](https://maaend.com) | `3.8.0` | MaaEnd 终末地小助手：基于视觉 AI 的「明日方舟：终末地」自动化工具 | `scoop install personal/maaend` |
 | [magpie-experimental](https://github.com/SAOG0721/Magpie) | `0.7.2-experimental` | 大力喜鹊 (Magpie Experimental by SAOG0721) — 支持 DLSS/FSR/XeSS、帧生成、DLSSNR 与 RTX Video 的窗口缩放实验版 | `scoop install personal/magpie-experimental` |
@@ -41,7 +41,7 @@ scoop install personal/<软件名>
 | [musictag](https://github.com/zsxink/MusicTag) | `0.2.3` | 逐首为本地 FLAC/MP3 补全元数据（歌名/专辑/封面/歌词）的跨平台桌面工具 | `scoop install personal/musictag` |
 | [ok-ww](https://ok-script.com/ok-ww) | `3.8.21` | 鸣潮 后台自动战斗 自动刷声骸 一键日常 \| Automation for Wuthering Waves | `scoop install personal/ok-ww` |
 | [opensense](https://github.com/archivesteak/opensense) | `0.3.6` | 适用于 Acer Nitro 与 Predator 笔记本的风扇、性能与灯效控制工具（NitroSense / PredatorSense 开源替代） | `scoop install personal/opensense` |
-| [optimizerduck](https://github.com/itsfatduck/optimizerDuck) | `2.30.0` | Free, open-source Windows optimization tool for performance, privacy, and simplicity. | `scoop install personal/optimizerduck` |
+| [optimizerduck](https://github.com/itsfatduck/optimizerDuck) | `2.36.7` | Free, open-source Windows optimization tool for performance, privacy, and simplicity. | `scoop install personal/optimizerduck` |
 | [optiscaler-nightly](https://github.com/optiscaler/OptiScaler-nightly) | `10.0.1-pre1.20270101.6112cd5c` | OptiScaler Nightly 帧生成与超分模组每日构建包 | `scoop install personal/optiscaler-nightly` |
 | [pane](https://github.com/LBEILC/Pane) | `2.3.0` | Windows 11 上的磨砂玻璃效率工具：启动器、剪贴板、鼠标手势、超级面板、AI | `scoop install personal/pane` |
 | [pixez](https://github.com/Notsfsssf/pixez-flutter) | `0.9.115` | 一个支持免代理直连及查看动图的第三方 Pixiv Flutter 客户端 | `scoop install personal/pixez` |
